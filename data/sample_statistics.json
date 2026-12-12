@@ -1,0 +1,85 @@
+{
+ "2": {
+  "rows": 100180,
+  "min_TSR_minus_TNR": -2.2567181012789206e-08,
+  "mm_rows": 180,
+  "mm_max_VNSIT": 5.551115123125783e-16,
+  "mm_min_PPT_minus_TSR": -1.0079756306577878e-08,
+  "mm_max_TNR": 6.661338147750939e-16,
+  "sig_rows": 100000,
+  "sig_min_TSR": 0.0002005815805015132,
+  "sig_min_TNR": 0.00020058158135194404,
+  "sig_frac_PPT_zero": 0.09891,
+  "sig_PPT_zero_channels": [
+   "depol"
+  ],
+  "sig_frac_PPT_below_TSR": 0.28158
+ },
+ "3": {
+  "rows": 100180,
+  "min_TSR_minus_TNR": -4.833308908658296e-08,
+  "mm_rows": 180,
+  "mm_max_VNSIT": 6.66133814775094e-16,
+  "mm_min_PPT_minus_TSR": -1.0650409561272622e-08,
+  "mm_max_TNR": 8.881784197001252e-16,
+  "sig_rows": 100000,
+  "sig_min_TSR": 0.0006205227990561113,
+  "sig_min_TNR": 0.0006205228851112743,
+  "sig_frac_PPT_zero": 0.08791,
+  "sig_PPT_zero_channels": [
+   "depol"
+  ],
+  "sig_frac_PPT_below_TSR": 0.22335
+ },
+ "4": {
+  "rows": 100180,
+  "min_TSR_minus_TNR": -9.6816918926379e-08,
+  "mm_rows": 180,
+  "mm_max_VNSIT": 1.7180366135734147e-16,
+  "mm_min_PPT_minus_TSR": -2.4415531404866136e-08,
+  "mm_max_TNR": 1.5543122344752192e-15,
+  "sig_rows": 100000,
+  "sig_min_TSR": 0.0007837468375027079,
+  "sig_min_TNR": 0.0005155864216903616,
+  "sig_frac_PPT_zero": 0.07647,
+  "sig_PPT_zero_channels": [
+   "depol"
+  ],
+  "sig_frac_PPT_below_TSR": 0.19271
+ },
+ "5": {
+  "rows": 20300,
+  "min_TSR_minus_TNR": -1.511604330595162e-07,
+  "mm_rows": 300,
+  "mm_max_VNSIT": 2.950794348139261e-16,
+  "mm_min_PPT_minus_TSR": -4.6693745303907926e-08,
+  "mm_max_TNR": 1.5543122344752192e-15,
+  "sig_rows": 20000,
+  "sig_min_TSR": 0.0009216781278200692,
+  "sig_min_TNR": 0.000780377903767171,
+  "sig_frac_PPT_zero": 0.0741,
+  "sig_PPT_zero_channels": [
+   "depol"
+  ],
+  "sig_frac_PPT_below_TSR": 0.1836
+ },
+ "total_rows": 320840,
+ "horodecki": {
+  "3.5": {
+   "min_eig": 0.0,
+   "min_eig_PT": 0.012568191547629032,
+   "margA_dev": 5.551115123125783e-17,
+   "realign_norm": 1.0764548226411423,
+   "TSR_ZF": -2.291722367431248e-12,
+   "TSR_CGLMP": -3.0634383918481944e-12
+  },
+  "4.0": {
+   "min_eig": 2.7755575615628914e-17,
+   "min_eig_PT": -3.469446951953614e-17,
+   "margA_dev": 5.551115123125783e-17,
+   "realign_norm": 1.1567382201013898,
+   "TSR_ZF": -2.538458332423943e-11,
+   "TSR_CGLMP": -3.0632163472432694e-12
+  }
+ }
+}
